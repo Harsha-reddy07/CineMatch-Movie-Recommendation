@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Private API keys
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+
+# Large datasets
+datasets/credits.csv
+datasets/keywords.csv
+datasets/movies_metadata.csv
+
+# Keep cleaned dataset local for now
+datasets/movies_clean.csv
