@@ -18,6 +18,3 @@ __pycache__/
 datasets/credits.csv
 datasets/keywords.csv
 datasets/movies_metadata.csv
-
-# Keep cleaned dataset local for now
-datasets/movies_clean.csv
